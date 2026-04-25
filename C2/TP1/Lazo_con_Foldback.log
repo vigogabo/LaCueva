@@ -1,0 +1,84 @@
+LTspice 24.1.5 for Windows
+Circuit: C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP1\Lazo_con_Foldback.net
+Start Time: Sun Apr 19 13:17:32 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 5.02168e-06
+vernier = 0.0625
+vernier = 0.03125
+vernier = 0.015625
+vernier = 0.0078125
+vernier = 0.00390625
+vernier = 0.00195312
+Gmin = 4.57886e-06
+vernier = 0.000976562
+vernier = 0.00130208
+Gmin = 4.56732e-06
+vernier = 0.00173611
+vernier = 0.00231481
+Gmin = 4.54722e-06
+vernier = 0.00308642
+Gmin = 4.51576e-06
+vernier = 0.00411522
+vernier = 0.00548696
+Gmin = 4.46345e-06
+vernier = 0.00731595
+vernier = 0.00975459
+Gmin = 4.38129e-06
+vernier = 0.0130061
+Gmin = 4.25512e-06
+vernier = 0.0173415
+vernier = 0.023122
+Gmin = 4.0516e-06
+vernier = 0.0308293
+vernier = 0.0411057
+Gmin = 3.74743e-06
+vernier = 0.0548076
+Gmin = 3.31521e-06
+vernier = 0.0730768
+vernier = 0.0974357
+Gmin = 2.70101e-06
+vernier = 0.129914
+vernier = 0.173219
+Gmin = 1.95215e-06
+vernier = 0.230959
+Gmin = 1.17651e-06
+vernier = 0.307945
+vernier = 0.410593
+Gmin = 5.10021e-07
+vernier = 0.547457
+vernier = 0.729942
+Gmin = 1.38954e-07
+vernier = 0.973256
+Gmin = 1.92399e-08
+vernier = 1
+Gmin = 2.06587e-09
+Gmin = 2.21821e-10
+Gmin = 2.38178e-11
+Gmin = 2.55742e-12
+Gmin = 2.74601e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.707 seconds.
+
+Files loaded:
+C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP1\Lazo_con_Foldback.net
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.mos
+

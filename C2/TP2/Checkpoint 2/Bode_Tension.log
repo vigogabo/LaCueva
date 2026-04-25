@@ -1,0 +1,16 @@
+LTspice 24.1.5 for Windows
+Circuit: C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP2\Checkpoint 2\Bode_Tension.net
+Start Time: Sat Apr 25 15:01:31 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.271 seconds.
+
+Files loaded:
+C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP2\Checkpoint 2\Bode_Tension.net
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.mos
+

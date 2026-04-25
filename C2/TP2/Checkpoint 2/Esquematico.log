@@ -1,0 +1,44 @@
+LTspice 24.1.5 for Windows
+Circuit: C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP2\Checkpoint 2\Esquematico.net
+Start Time: Sat Apr 25 13:36:11 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+Gmin = 2.85678e-06
+vernier = 0.25
+vernier = 0.333333
+Gmin = 1.7232e-06
+vernier = 0.444444
+vernier = 0.592592
+Gmin = 5.91931e-07
+vernier = 0.790123
+Gmin = 1.15494e-07
+vernier = 1
+Gmin = 1.24011e-08
+Gmin = 1.33156e-09
+Gmin = 1.42975e-10
+Gmin = 1.53518e-11
+Gmin = 1.64839e-12
+Gmin = 1.76994e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.459 seconds.
+
+Files loaded:
+C:\Users\ApoloXVIII\Desktop\LaCueva\C2\TP2\Checkpoint 2\Esquematico.net
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\ApoloXVIII\AppData\Local\LTspice\lib\cmp\standard.mos
+
